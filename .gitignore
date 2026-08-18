@@ -1,0 +1,25 @@
+# Unity 生成的文件夹
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+
+# 版本控制文件
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# IDE 文件
+.idea/
+.vs/
+.vscode/
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
